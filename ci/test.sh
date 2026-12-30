@@ -1,4 +1,4 @@
-#/usr/bin/bash
+#!/usr/bin/env bash
 set -eu -o pipefail
 
 TEST_IMAGE="${TEST_IMAGE:-test-image:latest}"
