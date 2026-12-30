@@ -18,6 +18,11 @@ repos:
         # Defaults to latest, uncomment to pin image:
         # entry: hadolint/hadolint:v2.19.0 hadolint
 
+  - repo: https://github.com/koalaman/shellcheck-precommit
+    rev: v0.12.0
+    hooks:
+      - id: shellcheck
+
   # Static security analysis of GitHub actions https://github.com/woodruffw/zizmor
   # Additional config should go in .github/zizmor.yml
   - repo: https://github.com/woodruffw/zizmor-pre-commit
